@@ -1,4 +1,4 @@
-_**Note:** The following examples are based [dockerized version](https://hub.docker.com/repository/docker/commixproject/commix-testbed) of Commix-testbed (e.g. http://lab:9090)._
+_**Note:** The following examples are based on [dockerized version](https://hub.docker.com/repository/docker/commixproject/commix-testbed) of Commix-testbed (e.g. http://lab:9090)._
 
 ### 1. Regular (GET / POST)
 
@@ -197,6 +197,7 @@ _**Note:** The following examples are based [dockerized version](https://hub.doc
 
 **Eval user-agent-based example exploitation:**
 * `python3 commix.py -u "http://lab:9090/scenarios/user-agent/ua(eval).php" -p user-agent`
+
 
 
 ### 4. Cookie HTTP Header
