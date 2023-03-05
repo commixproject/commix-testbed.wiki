@@ -67,16 +67,16 @@ _**Note:** The following examples are based on [dockerized version](https://hub.
 
 **Classic example & Digest HTTP authentication exploitation:**
 
-* `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/classic_digest_auth.php?addr=127.0.0.1" --auth-cred="admin:admin" --auth-type="basic"`
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/classic_digest_auth.php?addr=127.0.0.1" --auth-cred="admin:admin" --auth-type="digest"`
 
-* `python3 commix.py -u "http://lab:9090/scenarios/regular/POST/classic_digest_auth.php" --data="addr=127.0.0.1" --auth-cred="admin:admin" --auth-type="basic"`
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/POST/classic_digest_auth.php" --data="addr=127.0.0.1" --auth-cred="admin:admin" --auth-type="digest"`
 
 
 **Blind regular example exploitation:**
 
-* `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/blind.php?addr=127.0.0.1" --technique=t`
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/blind.php?addr=127.0.0.1"`
 
-* `python3 commix.py -u "http://lab:9090/scenarios/regular/POST/blind.php" --data="addr=127.0.0.1" --technique=t`
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/POST/blind.php" --data="addr=127.0.0.1"`
 
 
 **Double Blind regular example exploitation:**
@@ -135,6 +135,11 @@ _**Note:** The following examples are based on [dockerized version](https://hub.
 
 * `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/preg_match.php?addr=127.0.0.1"`
 * `python3 commix.py -u "http://lab:9090/scenarios/regular/POST/preg_match.php" --data="addr=127.0.0.1"`
+
+
+**Preg_Replace() regular example exploitation:**
+
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/preg_replace.php?replace=/Hello/&with=Bye" -p with`
 
 
 **Assert() regular example exploitation:**
