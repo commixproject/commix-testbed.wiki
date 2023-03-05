@@ -142,6 +142,12 @@ _**Note:** The following examples are based on [dockerized version](https://hub.
 * `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/assert.php?user=ancst"`
 
 
+**Str_Replace() regular example exploitation:**
+
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/str_replace.php?user=ancst"`
+* `python3 commix.py -u "http://lab:9090/scenarios/regular/POST/str_replace.php" --data="user=ancst"`
+
+
 **Create_Function() regular example exploitation:**
 
 * `python3 commix.py -u "http://lab:9090/scenarios/regular/GET/create_function.php?user=ancst"`
